@@ -1,0 +1,16 @@
+## What are the best brain foods?
+In this Article, we are going to give you, our top 6 favorite brain foods here. One of the reasons why were eating brain foods and during that time. So, we developed our top ten brain foods. And we are gonna give them to you, right now okay.
+### walnuts:
+Number One walnuts. walnuts of the top nut for brain health. They have a significantly high concentration of DHA. A type of omega-3 fatty acid, DHA has been shown to protect the brains and new borns improve cognitive performance and adults. And just a quarter cup of walnuts provides nearly 100% of the recommended daily in taking of DHA.
+### Avocados :
+Number Two, avocados. People love avocados and we don’t think, they get enough credit for being a good brain food. The avocado is a fatty fruit and it promotes healthy blood flow this healthy blood flow is going to keep your blood pressure lower. And that is great for cognitive function.Okay, Reader, I got some good news for you on number three.
+### Dark Chocolate:
+Number three is dark chocolate. Studies show, that one-half ounce to one ounce of dark chocolate is beneficial to your brain. And cognitive function dark chocolate has powerful antioxidant properties, which is helpful to your brain and it is also a natural stimulant, which is going to stimulate your brain.
+### Broccoli:
+Number Four, broccoli. It’s not everybody’s favorite food, but it is a good brain food. Broccoli is a great source of vitamin, K and that’s going to improve your brain power.
+### Curry :
+The last one number five, is one of our favorites and the reason it is, because of we, love to eat curry. The food Curry, Curry has a spice in it, known as turmeric and turmeric is fastly becoming one of the most popular brain foods. Now here’s a caveat with this a lot of people are buying a turmeric pill and taking that but you’re going to get the same benefit from it. As if it was cooked in food. when it’s cooked in food it actually has a chemical reaction there and it’s going to be more beneficial to your brain in your memory. So. that’s good news love to eat curry eat more. Curry, you’ll get more turmeric and turmeric is going to be helpful to your memory.
+## Modafinil:
+[Modafinil](https://www.modup.net/blog/) well knows with its brand name Provigil. which was approved by the Food and Drug Administration to treat people with sleep disorders such as hypersomnia. But, Millions of users of the drugs are students or employees. Why students use it? Because during the examination they get tried from the bundle of books which they totally dislike and in past study days didn't focus on them. So they use it and start believing in it that may if helpful for them to focus on their exams. This is despite the lack of strong evidence to date showing that the drug actually works this way.
+
+So, guys, we hope you enjoyed. that list of my top 6 favorite brain foods your brain is like any other part of your body you’re going to need to support it with good nutrition and exercise and even some healthy brain foods.

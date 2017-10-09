@@ -1,0 +1,8 @@
+If you are into tailoring as a hobbyist, you probably have worked with different sewing supply stores. The problem is, most hobbyists have a tough time finding the different matching colors of supplies or quantities they need at physical stores. The site at [https://www.zippershipper.com](https://www.zippershipper.com) wants to solve this problem.
+![www.zippershipper.com](http://i.ebayimg.com/images/i/110955557540-0-1/s-l1000.jpg)
+
+From [blazer buttons](https://www.zippershipper.com/engraved-monogrammed-metal-blazer-buttons-set) to zippers, you can find all sorts of sewing supplies at this online store, without the problem of not finding enough items in stock or color choices etc. Whatever you see on the site is also available in their stock! 
+
+The prices for hobbyist items at physical stores tend to be high. However, the internet stores can give you much better pricing for blazer buttons, [zipper pulls](https://www.zippershipper.com/zipper-sliders), zippers etc. since they don’t have the overhead that the physical stores do. For this reason, it is always a better idea to check the prices at online stores before going ahead an purchasing zipper supplies at physical stores. 
+
+If you have never tried purchasing items online before, make sure to check out **zippershipper.com** to see the large inventory they have when it comes to sewing supplies. You won’t bother with physical stores ever again! 

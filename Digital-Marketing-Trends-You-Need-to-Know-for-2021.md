@@ -1,4 +1,4 @@
-![digital marketing](https://image.freepik.com/free-psd/5g-wifi-connection-digital-marketing_23-2148386093.jpg)
+![digital marketing](https://image.freepik.com/free-vector/digital-marketing-concept-with-online-advertising-media-symbols-flat_1284-31958.jpg)
 
 The Covid-19 pandemic has changed the way businesses used to operate. Most of the buyers these days are interested to make a purchase online. Therefore, the sellers are also making efforts to move to the digital world for promoting their products and services. The changing customer preferences have given birth to digital marketing trends that are going to serve the community even after the pandemic. 
 
